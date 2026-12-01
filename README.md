@@ -35,13 +35,16 @@ This repository includes:
 
 ## Tools & Technologies
 
+
+## Tools & Technologies
+
 Tools and technologies encountered throughout my studies include:
 
-- Microsoft Windows
-- Windows Computer Management
-- Local Users and Groups
-- Windows File Explorer and NTFS Permissions
-- [Additional tools and technologies will be added as I progress.]
+- **Operating Systems:** Microsoft Windows, Linux
+- **Windows Administration:** Computer Management, Local Users and Groups
+- **File Systems & Permissions:** Windows File Explorer, NTFS Permissions
+- **Linux Administration:** Linux command-line interface (CLI), user and permission management
+- **Additional tools and technologies will be added as my studies progress.**
 
 ## Why Cybersecurity Matters
 
