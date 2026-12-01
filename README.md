@@ -1,2 +1,2 @@
 # Gocha-Gogsadze
-My cybersecurity and ethical hacking study notes
+Cybersecurity portfolio documenting practical labs, technical exercises, security research, and continuous learning in cybersecurity and ethical hacking.
